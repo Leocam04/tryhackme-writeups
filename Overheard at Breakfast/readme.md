@@ -1,8 +1,8 @@
 #Overheard at Breakfast challenge - tryhackme
 ---
-**Enlace:** https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c
-**Categoría:** OSINT
-**Herramientas:** terminal / hashing
+-**Enlace:** https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c
+-**Categoría:** OSINT
+-**Herramientas:** terminal / hashing
 ---
 escenario:
 >"Información del conserje
