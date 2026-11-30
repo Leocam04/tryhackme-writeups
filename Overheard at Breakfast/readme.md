@@ -11,6 +11,7 @@ escenario:
 ---
 archivo:
 <img width="1175" height="781" alt="conversation" src="https://github.com/user-attachments/assets/ae129153-5c72-4275-8e2a-05b58db576a2" />
+
 ---
 objectivo:
 buscar la bandera.
@@ -19,14 +20,18 @@ pasos:
 abrí la terminal y copié este codigo:
 
 <img width="1483" height="177" alt="image" src="https://github.com/user-attachments/assets/1d6cbfac-7d9f-4f08-a7fa-171297aac069" />
+
 ---
 y me da este echo:
 <img width="1307" height="216" alt="image" src="https://github.com/user-attachments/assets/c3505fbf-2e91-45a8-a89e-960205d7b959" />
+
 ---
-nos fuimos al navegador y colocamos este link:
+Con el resultado obtenido, accedí al perfil correspondiente en el navegador para revisar los detalles:
 <img width="1825" height="759" alt="image" src="https://github.com/user-attachments/assets/342c80d8-71cf-43c0-9198-3de3032828ca" />
+
 ---
 Localicé el dato en la descripción y lo procesé en la terminal con Base64
 <img width="1639" height="255" alt="image" src="https://github.com/user-attachments/assets/5d816866-eb46-4300-bd33-a1e66379d6da" />
+
 ---
 y así obtuvimos la bandera del challenge.
