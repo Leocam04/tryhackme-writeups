@@ -1,8 +1,7 @@
-# Mr. Phisher challenge — TryHackMe
-https://tryhackme.com/room/mrphisher
-
-**Categoría:** Malware Analysis / Phishing / Reverse Engineering básico
-**Herramientas:** LibreOffice / editor de macros VBA, Python, Terminal
+* **Plataforma:** TryHackMe
+* **Enlace:** [Mr. Phisher](https://tryhackme.com/room/mrphisher)
+* **Categoría:** Malware Analysis / Static Analysis
+* **Herramientas:** LibreOffice / Editor de Macros VBA, Python 3
 
 Escenario:
 "Recibí un correo electrónico sospechoso con un archivo adjunto de aspecto muy extraño. Sigue pidiéndome que "habilite macros". ¿Cuáles son esos?"
