@@ -1,7 +1,6 @@
 * **Plataforma:** TryHackMe
 * **Enlace:** [Investigating Windows](https://tryhackme.com/room/investigatingwindows)
 * **Categoría:** DFIR / Windows Forensics / Incident Response
-* **Dificultad:** Fácil
 
 escenario:
 Este es un desafío que es exactamente lo que dice la lata, existen algunos desafíos relacionados con la investigación de una máquina con Windows que ha sido comprometida previamente.
