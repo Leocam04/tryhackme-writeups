@@ -1,5 +1,5 @@
-Handbook for the Recently Compromised — TryHackMe
-https://tryhackme.com/room/handbookfortherecentlycompromised
+**Handbook for the Recently Compromised — TryHackMe
+**Link: https://tryhackme.com/room/handbookfortherecentlycompromised
 
 metadatos: MITRE ATT&CK, Terminal, cyberchef, evtx_dump. Enfoque: Windows Forensics / Log Analysis (.evtx) Herramientas: evtx_dump, CyberChef, MITRE ATT&CK, Terminal
 
