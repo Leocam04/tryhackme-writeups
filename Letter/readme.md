@@ -1,8 +1,8 @@
 #Letter challenge - tryhackme
 ---
--**Enlace:** https://tryhackme.com/room/letter
--**Categoría:** OSINT
--**Herramientas:** Gemini IA / google search
+**Enlace:** https://tryhackme.com/room/letter
+**Categoría:** OSINT
+**Herramientas:** Gemini IA / google search
 ---
 escenario:
 >Es sólo otro lunes por la mañana en su ruta de entrega de correo cuando una carta inusual llama su atención. El sobre está maltratado y plagado de agujeros, como si hubiera pasado por una tormenta. La dirección es apenas legible y sus compañeros de trabajo en la oficina de correos la descartan como una causa perdida.
