@@ -1,7 +1,7 @@
-**Handbook for the Recently Compromised — TryHackMe
-**Link: https://tryhackme.com/room/handbookfortherecentlycompromised
-
-metadatos: MITRE ATT&CK, Terminal, cyberchef, evtx_dump. Enfoque: Windows Forensics / Log Analysis (.evtx) Herramientas: evtx_dump, CyberChef, MITRE ATT&CK, Terminal
+* **Plataforma:** TryHackMe
+* **Enlace:** [Handbook for the Recently Compromised](https://tryhackme.com/room/handbookfortherecentlycompromised)
+* **Categoría:** DFIR / Windows Forensics / Log Analysis (`.evtx`)
+* **Herramientas:** `evtx_dump`, CyberChef, MITRE ATT&CK, Terminal
 
 mision: Una estación de trabajo Windows ha sido marcada por actividad inusual. Examine sus registros de eventos, siga la secuencia de acciones sospechosas y descubra cómo se vio comprometido el host. Se le han proporcionado registros de eventos de Windows recopilados de una estación de trabajo bajo investigación. Revise la actividad registrada, identifique los eventos asociados con la intrusión y cree una línea de tiempo que explique lo que hizo el atacante en el host.
 
