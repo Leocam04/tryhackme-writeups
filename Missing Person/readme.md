@@ -1,8 +1,8 @@
 #Missing Person challenge - tryhackme
 ---
--**Enlace:** [https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c](https://tryhackme.com/room/missingperson)
--**Categoría:** OSINT
--**Herramientas:** Gemini IA / google maps / exiftool 
+**Enlace:** [https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c](https://tryhackme.com/room/missingperson)
+**Categoría:** OSINT
+**Herramientas:** Gemini IA / google maps / exiftool 
 ---
 escenario:
 >"My friend went on holiday in 2025 and shared some photos, but I haven’t heard from him since. Can you help me track him down for the police report?"
